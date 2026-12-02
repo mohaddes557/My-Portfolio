@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohaddesah Yaqubi - My creative projects and portfolio">
+
+  <title>نمونه‌کارها | Mohaddesah Yaqubi</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/plugins/font-awesome.css">
+  <link rel="shortcut icon" type="image/png" href="img/favicon.png">
+</head>
+
+<body>
+
+  <!-- Background Lines -->
+  <div class="bg-lines">
+    <div class="bg-line"></div>
+    <div class="bg-line"></div>
+    <div class="bg-line"></div>
+    <div class="bg-line"></div>
+    <div class="bg-line"></div>
+  </div>
+
+  <!-- Mobile Header -->
+  <div class="header-mobile">
+    <button type="button" class="header-toggle" aria-label="Open navigation">
+      <i class="fas fa-bars"></i>
+    </button>
+    <h2>Mohaddesah</h2>
+  </div>
+
+  <!-- Sidebar -->
+  <nav class="header-main" aria-label="Main navigation">
+
+    <div class="logo">
+      <img src="img/logo.png" width="100" height="100" alt="Mohaddesah Yaqubi logo">
+      <p>Portfolio</p>
+    </div>
+
+    <ul>
+      <li data-tooltip="Home">
+        <a href="index.html" class="social-icon" aria-label="Home">
+          <img src="icons/home.svg" alt="Home">
+          <span class="nav-label" data-fa="خانه" data-en="Home">خانه</span>
+        </a>
+      </li>
+
+      <li data-tooltip="About">
+        <a href="about.html" class="social-icon" aria-label="About">
+          <img src="icons/user.svg" alt="About">
+          <span class="nav-label" data-fa="درباره " data-en="About">درباره </span>
+        </a>
+      </li>
+
+      <li data-tooltip="Projects">
+        <a href="project.html" class="social-icon active" aria-label="Projects">
+          <img src="icons/briefcase.svg" alt="Projects">
+          <span class="nav-label" data-fa="پروژه‌ها" data-en="Projects">پروژه‌ها</span>
+        </a>
+      </li>
+
+      <li data-tooltip="Contact">
+        <a href="contact.html" class="social-icon" aria-label="Contact">
+          <img src="icons/phone-call.svg" alt="Contact">
+          <span class="nav-label" data-fa="تماس" data-en="Contact">تماس</span>
+        </a>
+      </li>
+    </ul>
+
+  </nav>
+
+  <!-- Language -->
+  <div class="language">
+    <button type="button" data-lang="fa" class="active">فارسی</button>
+    <button type="button" data-lang="en">English</button>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer-note">© Mohaddesah Yaqubi</div>
+
+
+  
+     <section  class="titles"> 
+ <h1 data-fa="نمونه کار های من " data-en="My Projects">
+        نمونه کارهای من
+      </h1>
+     <svg xmlns="http://www.w3.org/2000/svg" width="140" height="40" viewBox="0 0 140 40">
+  <defs>
+    <filter id="neonGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <path
+    d="M5 20 H45 M45 20 C45 11 57 11 62 20 C67 29 79 29 79 20 C79 11 67 11 62 20 C57 29 45 29 45 20 M79 20 H135"
+    fill="none"
+    stroke="#FF6A00"
+    stroke-width="1.4"
+    stroke-linecap="round"
+    filter="url(#neonGlow)"
+  />
+</svg>
+ </section>
+  <!-- Main Content -->
+  <main class="page">
+
+    <section class="panel projects-panel">
+
+      <div class="eyebrow"
+           data-fa="چیزهایی که ساخته‌ام"
+           data-en="Things I have created">
+        چیزهایی که ساخته‌ام
+      </div>
+
+
+      <p class="projects-description"
+         data-fa="مجموعه‌ای از پروژه‌ها و تجربه‌های خلاقانه من"
+         data-en="A collection of my creative projects and experiences">
+        مجموعه‌ای از پروژه‌ها و تجربه‌های خلاقانه من
+      </p>
+
+      <!-- Project Grid -->
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card">
+
+          <div class="project-media">
+
+            <video autoplay muted loop playsinline controls
+                   preload="metadata">
+              <source src="videos/oxford.mp4" type="video/mp4">
+              Your browser does not support video.
+            </video>
+
+            <span class="project-number">01</span>
+
+          </div>
+
+          <div class="project-content">
+
+            <span class="project-category"
+                  data-fa="طراحی وب"
+                  data-en="Web Design">
+              طراحی وب
+            </span>
+
+            <h3 data-fa="پروژه Oxford"
+                data-en="Oxford Project">
+              پروژه Oxford
+            </h3>
+
+            <p data-fa="طراحی و توسعه یک وب‌سایت با استفاده از مهارت‌های طراحی وب."
+               data-en="A website project created using web design skills.">
+              طراحی و توسعه یک وب‌سایت با استفاده از مهارت‌های طراحی وب.
+            </p>
+
+            <button class="project-details-btn"
+                    type="button"
+                    data-project="oxford">
+
+              <span data-fa="مشاهده جزئیات"
+                    data-en="View Details">
+                مشاهده جزئیات
+              </span>
+
+              <i class="fas fa-arrow-left"></i>
+            </button>
+
+          </div>
+        </article>
+
+
+        <!-- Project 2 -->
+        <article class="project-card">
+
+          <div class="project-media project-placeholder">
+ <video autoplay muted loop playsinline controls
+                   preload="metadata">
+              <source src="videos/greenleafpark.mp4" type="video/mp4">
+              Your browser does not support video.
+            </video>
+
+            <span class="project-number">02</span>
+
+          </div>
+
+          <div class="project-content">
+
+            <span class="project-category"
+                  data-fa="پروژه پارک"
+                  data-en="Park ">
+              طراحی وردپرس
+            </span>
+
+            <h3 data-fa="پروژه پارک"
+                data-en="Park Project">
+              پروژه پارک
+            </h3>
+
+            <p data-fa="یک پروژه طراحی وب‌سایت با استفاده از سیستم مدیریت محتوای وردپرس."
+               data-en="A website project developed using WordPress CMS.">
+              یک پروژه طراحی وب‌سایت با استفاده از سیستم مدیریت محتوای وردپرس.
+            </p>
+
+            <button class="project-details-btn"
+                    type="button"
+                    data-project="wordpress">
+
+              <span data-fa="مشاهده جزئیات"
+                    data-en="View Details">
+                مشاهده جزئیات
+              </span>
+
+              <i class="fas fa-arrow-left"></i>
+            </button>
+
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- Project Details Modal -->
+  <div class="project-modal" id="projectModal"
+       aria-hidden="true">
+
+    <div class="modal-overlay"></div>
+
+    <div class="modal-content" role="dialog"
+         aria-modal="true"
+         aria-labelledby="modalTitle">
+
+      <button class="modal-close" type="button"
+              aria-label="Close">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div class="modal-header">
+
+        <span class="project-category" id="modalCategory"></span>
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDescription"></p>
+
+      </div>
+
+      <div class="modal-video" id="modalVideoContainer">
+        <video id="modalVideo" controls playsinline>
+          <source src="videos/greenleafpark.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <h3 class="gallery-heading"
+          data-fa="تصاویر پروژه"
+          data-en="Project Gallery">
+        تصاویر پروژه
+      </h3>
+
+      <div class="project-gallery" id="projectGallery"></div>
+
+      <div class="modal-technologies">
+        <h3 data-fa="تکنولوژی‌های استفاده‌شده"
+            data-en="Technologies Used">
+          تکنولوژی‌های استفاده‌شده
+        </h3>
+
+        <div class="tags" id="modalTags"></div>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- Image Viewer -->
+  <div class="image-viewer" id="imageViewer">
+    <button type="button" class="image-viewer-close"
+            aria-label="Close image">
+      <i class="fas fa-times"></i>
+    </button>
+
+    <img src="" alt="Project screenshot" id="viewerImage">
+  </div>
+
+    
+
+
+  <!-- JavaScript -->
+  <script src="JS/script.js" defer></script>
+
+</body>
+</html>
